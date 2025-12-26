@@ -1,7 +1,1532 @@
 [
-  "https://shop.skysecure.ai/products?subCategoryId=68931f427874310ffca28ea2",
-  "https://shop.skysecure.ai/products?subCategoryId=68931f337874310ffca28e96",
-  "https://shop.skysecure.ai/products?subCategoryId=68931f257874310ffca28e8a",
-  "https://shop.skysecure.ai/products?subCategoryId=68931f137874310ffca28e7e",
-  "https://shop.skysecure.ai/products?subCategoryId=68931efb7874310ffca28e72"
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--windows-server-2025-standard-8-core-license-pack-3-year--6895f3c7ef1ca6239ac8d462"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--windows-server-2025-standard-2-core-license-pack-1-year--6895f3c7ef1ca6239ac8d449"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--windows-server-2025-standard-8-core-license-pack-1-year--6895f3c7ef1ca6239ac8d430"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--windows-server-2025-standard-2-core-license-pack-3-year--6895f3c7ef1ca6239ac8d417"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/data-management--windows-server-2025-datacenter-2-core-license-pack-3-year--6895f3c6ef1ca6239ac8d3fe"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/data-management--windows-server-2025-datacenter-8-core-license-pack-1-year--6895f3c6ef1ca6239ac8d3e5"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/data-management--windows-server-2025-datacenter-8-core-license-pack-3-year--6895f3c6ef1ca6239ac8d3cc"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/data-management--windows-server-2025-datacenter-2-core-license-pack-1-year--6895f3c6ef1ca6239ac8d3b3"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--windows-server-2025-cal-1-user-cal-3-year--6895f3c6ef1ca6239ac8d39a"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--windows-server-2025-cal-1-user-cal-1-year--6895f3c6ef1ca6239ac8d381"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--windows-server-2025-cal-1-device-cal-1-year--6895f3c6ef1ca6239ac8d368"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--windows-server-2025-cal-1-device-cal-3-year--6895f3c6ef1ca6239ac8d34f"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--windows-server-2025-remote-desktop-services-1-user-cal-1-year--6895f3c6ef1ca6239ac8d336"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--windows-server-2025-remote-desktop-services-1-user-cal-3-year--6895f3c6ef1ca6239ac8d31d"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--windows-server-2025-rms-cal-1-device-cal-1-year--6895f3c5ef1ca6239ac8d304"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--windows-server-2025-rms-cal-1-user-cal-3-year--6895f3c5ef1ca6239ac8d2eb"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--windows-server-2025-rms-cal-1-user-cal-1-year--6895f3c5ef1ca6239ac8d2d2"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--windows-server-2025-rms-cal-1-device-cal-3-year--6895f3c5ef1ca6239ac8d2b9"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--system-center-2025-standard-2-core-license-pack-3-year--6895f3c5ef1ca6239ac8d2a0"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--system-center-2025-standard-2-core-license-pack-1-year--6895f3c5ef1ca6239ac8d287"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/data-management--system-center-2025-datacenter-2-core-license-pack-3-year--6895f3c5ef1ca6239ac8d26e"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/data-management--system-center-2025-datacenter-2-core-license-pack-1-year--6895f3c5ef1ca6239ac8d255"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/data-management--sql-server-standard-2022-2-core-license-pack-1-year--6895f3c5ef1ca6239ac8d23c"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/data-management--sql-server-standard-2022-2-core-license-pack-3-year--6895f3c5ef1ca6239ac8d223"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--sql-server-2022-enterprise-2-core-license-pack-3-year--6895f3c5ef1ca6239ac8d20a"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--sql-server-2022-enterprise-2-core-license-pack-1-year--6895f3c4ef1ca6239ac8d1f1"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/data-management--sql-server-big-data-node-cores-1-year-subscription--6895f3c4ef1ca6239ac8d1d8"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--win-server-std-core-ext-security-2012-2-core-y2-october-2024-2025--6895f3c4ef1ca6239ac8d1bf"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--win-server-std-core-ext-security-2012-8-core-y2-october-2024-2025--6895f3c4ef1ca6239ac8d1a6"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--win-server-dc-core-ext-security-2012-8-core-y2-october-2024-2025--6895f3c4ef1ca6239ac8d18d"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--win-server-dc-core-ext-security-2012-2-core-y2-october-2024-2025--6895f3c4ef1ca6239ac8d174"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/data-management--esu-for-sql-2014-ee-2-core-pack-for-1st-year-eos-coverage-july-10-2024-july-8-2025--6895f3c4ef1ca6239ac8d15b"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/data-management--esu-for-sql-2014-ee-per-server-for-1st-year-eos-coverage-july-10-2024-july-8-2025--6895f3c4ef1ca6239ac8d142"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/data-management--esu-for-sql-2014-std-2-core-pack-for-1st-year-eos-coverage-july-10-2024-july-8-2025--6895f3c4ef1ca6239ac8d129"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/data-management--esu-for-sql-2014-std-per-server-for-1st-year-eos-coverage-july-10-2024-july-8-2025--6895f3c4ef1ca6239ac8d110"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/data-management--esu-for-sql-2012-ee-2-core-pack-for-3rd-year-eos-july-2024-july-2025--6895f3c3ef1ca6239ac8d0f7"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/data-management--esu-for-sql-2012-std-2-core-pack-for-3rd-year-eos-july-2024-july-2025--6895f3c3ef1ca6239ac8d0de"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/data-management--azure-sql-edge-3-year--6895f3c3ef1ca6239ac8d0c5"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/data-management--azure-sql-edge-1-year--6895f3c3ef1ca6239ac8d0ac"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--word-ltsc-for-mac-2024--6895f3c3ef1ca6239ac8d093"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--word-ltsc-2024--6895f3c3ef1ca6239ac8d07a"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--windows-server-2025-standard-2-core--6895f3c3ef1ca6239ac8d061"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--windows-server-2025-standard-16-core-license-pack--6895f3c3ef1ca6239ac8d048"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/data-management--windows-server-2025-datacenter-2-core--6895f3c3ef1ca6239ac8d02f"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/data-management--windows-server-2025-datacenter-16-core--6895f3c3ef1ca6239ac8d016"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--windows-server-2025-1-device-cal--6895f3c2ef1ca6239ac8cffd"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--windows-server-2025-1-user-cal--6895f3c2ef1ca6239ac8cfe4"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--windows-server-2025-remote-desktop-services-1-user-cal--6895f3c2ef1ca6239ac8cfcb"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--windows-server-2025-remote-desktop-services-1-device-cal--6895f3c2ef1ca6239ac8cfb2"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--windows-server-2022-rights-management-external-connector--6895f3c2ef1ca6239ac8cf99"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--windows-server-2022-external-connector--6895f3c2ef1ca6239ac8cf80"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--rights-management-services-rms-2025-cal-1-user--6895f3c2ef1ca6239ac8cf67"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--rights-management-services-rms-2025-cal-1-device--6895f3c2ef1ca6239ac8cf4e"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--windows-server-2025-remote-desktop-services-external-connector-license-1--6895f3c2ef1ca6239ac8cf35"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--windows-11-pro-n-upgrade--6895f3c2ef1ca6239ac8cf1c"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--windows-11-home-n-to-pro-n-upgrade-for-microsoft-365-business--6895f3c2ef1ca6239ac8cf03"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--windows-11-pro-upgrade--6895f3c1ef1ca6239ac8ceea"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--windows-11-home-to-pro-upgrade-for-microsoft-365-business--6895f3c1ef1ca6239ac8ced1"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--windows-11-iot-enterprise-ltsc-2024--6895f3c1ef1ca6239ac8ceb8"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--windows-ggwa-windows-11-pro-legalization-get-genuine--6895f3c1ef1ca6239ac8ce9f"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--windows-ggwa-windows-11-pro-n-legalization-get-genuine--6895f3c1ef1ca6239ac8ce86"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--windows-11-enterprise-n-ltsc-2024-upgrade--6895f3c1ef1ca6239ac8ce6d"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--windows-11-enterprise-ltsc-2024-upgrade--6895f3c1ef1ca6239ac8ce54"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--windows-10-iot-enterprise-ltsc-2021--6895f3c1ef1ca6239ac8ce3b"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--windows-10-enterprise-n-ltsc-2021-upgrade--6895f3c1ef1ca6239ac8ce22"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--windows-10-enterprise-ltsc-2021-upgrade--6895f3c1ef1ca6239ac8ce09"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--visual-studio-professional-2022--6895f3c0ef1ca6239ac8cdf0"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--visio-ltsc-standard-2024--6895f3c0ef1ca6239ac8cdd7"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--visio-ltsc-professional-2024--6895f3c0ef1ca6239ac8cdbe"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/data-management--sql-server-2022-standard-core-2-core-license-pack--6895f3c0ef1ca6239ac8cda5"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/data-management--sql-server-2022-standard-edition--6895f3c0ef1ca6239ac8cd8c"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--sql-server-2022-enterprise-core-2-core-license-pack--6895f3c0ef1ca6239ac8cd73"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/data-management--sql-server-2022-1-user-cal--6895f3c0ef1ca6239ac8cd5a"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/data-management--sql-server-2022-1-device-cal--6895f3c0ef1ca6239ac8cd41"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--skype-for-business-server-standard-2019-device-cal--6895f3c0ef1ca6239ac8cd28"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--skype-for-business-server-standard-2019-user-cal--6895f3c0ef1ca6239ac8cd0f"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--skype-for-business-server-plus-2019-device-cal--6895f3bfef1ca6239ac8ccf6"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--skype-for-business-server-plus-2019-user-cal--6895f3bfef1ca6239ac8ccdd"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--skype-for-business-server-enterprise-2019-device-cal--6895f3bfef1ca6239ac8ccc4"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--skype-for-business-server-enterprise-2019-user-cal--6895f3bfef1ca6239ac8ccab"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--skype-for-business-server-2019--6895f3bfef1ca6239ac8cc92"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/collaboration-tools--sharepoint-standard-2019-device-cal--6895f3bfef1ca6239ac8cc79"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/collaboration-tools--sharepoint-standard-2019-user-cal--6895f3bfef1ca6239ac8cc60"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/collaboration-tools--sharepoint-server-2019--6895f3bfef1ca6239ac8cc47"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--sharepoint-enterprise-2019-device-cal--6895f3bfef1ca6239ac8cc2e"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--sharepoint-enterprise-2019-user-cal--6895f3bfef1ca6239ac8cc15"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--project-standard-2024--6895f3beef1ca6239ac8cbfc"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--project-server-2019-device-cal--6895f3beef1ca6239ac8cbe3"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--project-server-2019-user-cal--6895f3beef1ca6239ac8cbca"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--project-server-2019--6895f3beef1ca6239ac8cbb1"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--project-professional-2024--6895f3beef1ca6239ac8cb98"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--powerpoint-ltsc-for-mac-2024--6895f3beef1ca6239ac8cb7f"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--powerpoint-ltsc-2024--6895f3beef1ca6239ac8cb66"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--outlook-ltsc-for-mac-2024--6895f3beef1ca6239ac8cb4d"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--outlook-ltsc-2024--6895f3beef1ca6239ac8cb34"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--office-ltsc-standard-for-mac-2024--6895f3beef1ca6239ac8cb1b"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--office-ltsc-standard-2024--6895f3bdef1ca6239ac8cb02"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--office-ltsc-professional-plus-2024--6895f3bdef1ca6239ac8cae9"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--win-server-std-core-ext-security-2012-2-core-y1-october-2023-2024--6895f3bdef1ca6239ac8cad0"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--win-server-std-core-ext-security-2012-8-core-y1-october-2023-2024--6895f3bdef1ca6239ac8cab7"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--win-server-dc-core-ext-security-2012-2-core-y1-october-2023-2024--6895f3bdef1ca6239ac8ca9e"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--win-server-dc-core-ext-security-2012-8-core-y1-october-2023-2024--6895f3bdef1ca6239ac8ca85"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/data-management--esu-for-sql-2012-std-2-core-pack-for-2nd-year-eos-july-2023-july-2024--6895f3bdef1ca6239ac8ca6c"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/data-management--esu-for-sql-2012-ee-2-core-pack-for-2nd-year-eos-july-2023-july-2024--6895f3bdef1ca6239ac8ca53"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/data-management--esu-for-sql-2012-std-2-core-pack-for-1st-year-eos-july-2022-july-2023--6895f3bdef1ca6239ac8ca3a"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/data-management--esu-for-sql-2012-ee-2-core-pack-for-1st-year-eos-july-2022-july-2023--6895f3bdef1ca6239ac8ca21"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--exchange-server-standard-2019-user-cal--6895f3bdef1ca6239ac8ca08"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--exchange-server-standard-2019-device-cal--6895f3bcef1ca6239ac8c9ef"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--exchange-server-standard-2019--6895f3bcef1ca6239ac8c9d6"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--exchange-server-enterprise-2019-user-cal--6895f3bcef1ca6239ac8c9bd"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--exchange-server-enterprise-2019-device-cal--6895f3bcef1ca6239ac8c9a4"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--exchange-server-enterprise-2019--6895f3bcef1ca6239ac8c98b"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--excel-ltsc-for-mac-2024--6895f3bcef1ca6239ac8c972"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--excel-ltsc-2024--6895f3bcef1ca6239ac8c959"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--biztalk-server-2020-standard--6895f3bcef1ca6239ac8c940"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--biztalk-server-2020-enterprise--6895f3bcef1ca6239ac8c927"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--biztalk-server-2020-branch--6895f3bcef1ca6239ac8c90e"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--access-ltsc-2024--6895f3bbef1ca6239ac8c8f5"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/cloud-services--windows-365-frontline-gpu-max--6895f3bbef1ca6239ac8c8cc"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/cloud-services--windows-365-frontline-8-vcpu-32-gb-512-gb--6895f3bbef1ca6239ac8c8a3"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/cloud-services--windows-365-frontline-gpu-standard--6895f3bbef1ca6239ac8c87a"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/cloud-services--windows-365-frontline-gpu-super--6895f3bbef1ca6239ac8c851"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/cloud-services--windows-365-frontline-2-vcpu-8-gb-128-gb--6895f3bbef1ca6239ac8c828"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/cloud-services--windows-365-frontline-16-vcpu-64-gb-1-tb--6895f3bbef1ca6239ac8c7ff"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/cloud-services--windows-365-frontline-4-vcpu-16-gb-512-gb--6895f3bbef1ca6239ac8c7d6"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/cloud-services--windows-365-frontline-4-vcpu-16-gb-128-gb--6895f3bbef1ca6239ac8c7ad"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/cloud-services--windows-365-frontline-2-vcpu-4-gb-64-gb--6895f3bbef1ca6239ac8c784"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/cloud-services--windows-365-frontline-2-vcpu-4-gb-128-gb--6895f3baef1ca6239ac8c75b"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/cloud-services--windows-365-frontline-2-vcpu-4-gb-256-gb--6895f3baef1ca6239ac8c732"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/cloud-services--windows-365-frontline-16-vcpu-64-gb-512-gb--6895f3baef1ca6239ac8c709"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/cloud-services--windows-365-frontline-2-vcpu-8-gb-256-gb--6895f3baef1ca6239ac8c6e0"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/cloud-services--windows-365-frontline-8-vcpu-32-gb-128-gb--6895f3baef1ca6239ac8c6b7"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/cloud-services--windows-365-frontline-8-vcpu-32-gb-256-gb--6895f3baef1ca6239ac8c68e"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/cloud-services--windows-365-frontline-4-vcpu-16-gb-256-gb--6895f3baef1ca6239ac8c665"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--windows-365-enterprise-2-vcpu-4-gb-256-gb--6895f3baef1ca6239ac8c63c"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--windows-365-enterprise-gpu-standard--6895f3baef1ca6239ac8c613"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--windows-365-enterprise-4-vcpu-16-gb-128-gb--6895f3b9ef1ca6239ac8c5ea"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--windows-365-enterprise-2-vcpu-4-gb-64-gb--6895f3b9ef1ca6239ac8c5c1"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--windows-365-enterprise-2-vcpu-8-gb-256-gb--6895f3b9ef1ca6239ac8c598"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--windows-365-enterprise-2-vcpu-4-gb-128-gb--6895f3b9ef1ca6239ac8c56f"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--windows-365-enterprise-gpu-max--6895f3b9ef1ca6239ac8c546"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--windows-365-enterprise-16-vcpu-64-gb-1-tb--6895f3b9ef1ca6239ac8c51d"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--windows-365-enterprise-2-vcpu-8-gb-128-gb--6895f3b9ef1ca6239ac8c4f4"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--windows-365-enterprise-16-vcpu-64-gb-512-gb--6895f3b9ef1ca6239ac8c4cb"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--windows-365-enterprise-8-vcpu-32-gb-512-gb--6895f3b9ef1ca6239ac8c4a2"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--windows-365-enterprise-8-vcpu-32-gb-128-gb--6895f3b9ef1ca6239ac8c479"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--windows-365-enterprise-4-vcpu-16-gb-256-gb--6895f3b8ef1ca6239ac8c450"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--windows-365-enterprise-8-vcpu-32-gb-256-gb--6895f3b8ef1ca6239ac8c427"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--windows-365-enterprise-4-vcpu-16-gb-512-gb--6895f3b8ef1ca6239ac8c3fe"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--windows-365-enterprise-gpu-super--6895f3b8ef1ca6239ac8c3d5"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/cloud-services--windows-365-disaster-recovery-plus-up-to-16vcpu--6895f3b8ef1ca6239ac8c3ac"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/cloud-services--windows-365-disaster-recovery-plus-up-to-8vcpu--6895f3b8ef1ca6239ac8c383"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/cloud-services--windows-365-disaster-recovery-plus-up-to-4vcpu--6895f3b8ef1ca6239ac8c35a"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/cloud-services--windows-365-cross-region-disaster-recovery-add-on--6895f3b8ef1ca6239ac8c331"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/cloud-services--windows-365-business-2-vcpu-4-gb-128-gb-with-windows-hybrid-benefit--6895f3b8ef1ca6239ac8c308"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/cloud-services--windows-365-business-8-vcpu-32-gb-128-gb-with-windows-hybrid-benefit--6895f3b8ef1ca6239ac8c2df"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/cloud-services--windows-365-business-2-vcpu-4-gb-256-gb-with-windows-hybrid-benefit--6895f3b7ef1ca6239ac8c2b6"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/cloud-services--windows-365-business-16-vcpu-64-gb-1-tb-with-windows-hybrid-benefit--6895f3b7ef1ca6239ac8c28d"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/cloud-services--windows-365-business-2-vcpu-4-gb-64-gb-with-windows-hybrid-benefit--6895f3b7ef1ca6239ac8c264"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/cloud-services--windows-365-business-8-vcpu-32-gb-256-gb-with-windows-hybrid-benefit--6895f3b7ef1ca6239ac8c23b"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/cloud-services--windows-365-business-8-vcpu-32-gb-512-gb-with-windows-hybrid-benefit--6895f3b7ef1ca6239ac8c212"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/cloud-services--windows-365-business-16-vcpu-64-gb-512-gb-with-windows-hybrid-benefit--6895f3b7ef1ca6239ac8c1e9"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/cloud-services--windows-365-business-4-vcpu-16-gb-128-gb-with-windows-hybrid-benefit--6895f3b7ef1ca6239ac8c1c0"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/cloud-services--windows-365-business-2-vcpu-8-gb-128-gb-with-windows-hybrid-benefit--6895f3b7ef1ca6239ac8c197"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/cloud-services--windows-365-business-2-vcpu-8-gb-256-gb-with-windows-hybrid-benefit--6895f3b7ef1ca6239ac8c16e"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/cloud-services--windows-365-business-4-vcpu-16-gb-256-gb-with-windows-hybrid-benefit--6895f3b7ef1ca6239ac8c145"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/cloud-services--windows-365-business-4-vcpu-16-gb-512-gb-with-windows-hybrid-benefit--6895f3b6ef1ca6239ac8c11c"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/cloud-services--windows-365-business-2-vcpu-4-gb-256-gb--6895f3b6ef1ca6239ac8c0f3"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/cloud-services--windows-365-business-2-vcpu-8-gb-256-gb--6895f3b6ef1ca6239ac8c0ca"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/cloud-services--windows-365-business-16-vcpu-64-gb-512-gb--6895f3b6ef1ca6239ac8c0a1"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/cloud-services--windows-365-business-8-vcpu-32-gb-128-gb--6895f3b6ef1ca6239ac8c078"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/cloud-services--windows-365-business-4-vcpu-16-gb-256-gb--6895f3b6ef1ca6239ac8c04f"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/cloud-services--windows-365-business-16-vcpu-64-gb-1-tb--6895f3b6ef1ca6239ac8c026"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/cloud-services--windows-365-business-2-vcpu-4-gb-128-gb--6895f3b6ef1ca6239ac8bffd"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/cloud-services--windows-365-business-2-vcpu-4-gb-64-gb--6895f3b6ef1ca6239ac8bfd4"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/cloud-services--windows-365-business-4-vcpu-16-gb-128-gb--6895f3b5ef1ca6239ac8bfab"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/cloud-services--windows-365-business-4-vcpu-16-gb-512-gb--6895f3b5ef1ca6239ac8bf82"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/cloud-services--windows-365-business-8-vcpu-32-gb-512-gb--6895f3b5ef1ca6239ac8bf59"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/cloud-services--windows-365-business-8-vcpu-32-gb-256-gb--6895f3b5ef1ca6239ac8bf30"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/cloud-services--windows-365-business-2-vcpu-8-gb-128-gb--6895f3b5ef1ca6239ac8bf07"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--windows-1011-enterprise-e5--6895f3b5ef1ca6239ac8bede"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--windows-1011-enterprise-e3-vda--6895f3b5ef1ca6239ac8beb5"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--windows-1011-enterprise-e3-local-only--6895f3b5ef1ca6239ac8be8c"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--windows-1011-enterprise-e3--6895f3b5ef1ca6239ac8be63"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--microsoft-viva-learning--6895f3b5ef1ca6239ac8be3a"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--visio-plan-2--6895f3b4ef1ca6239ac8be11"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--visio-plan-1--6895f3b4ef1ca6239ac8bde8"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--universal-print-volume-add-on-10k-jobs--6895f3b4ef1ca6239ac8bdbf"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--universal-print-volume-add-on-500-jobs--6895f3b4ef1ca6239ac8bd96"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--universal-print--6895f3b4ef1ca6239ac8bd6d"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/collaboration-tools--microsoft-teams-premium--6895f3b4ef1ca6239ac8bd34"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/communication--teams-phone-with-domestic-and-international-calling--6895f3b4ef1ca6239ac8bd0b"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/communication--teams-essentials-and-teams-phone-with-domestic-and-international-calling--6895f3b4ef1ca6239ac8bce2"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--skype-for-business-plus-cal--6895f3b4ef1ca6239ac8bcb9"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/collaboration-tools--sharepoint-advanced-management-plan-1--6895f3b4ef1ca6239ac8bc80"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/collaboration-tools--sharepoint-plan-2--6895f3b3ef1ca6239ac8bc57"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/collaboration-tools--sharepoint-plan-1--6895f3b3ef1ca6239ac8bc2e"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--python-in-excel-add-on--6895f3b3ef1ca6239ac8bc05"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--project-online-essentials--6895f3b3ef1ca6239ac8bbdc"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--pro-direct-support-for-dynamics-365-operations--6895f3b3ef1ca6239ac8bbb3"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/governance-and-compliance--priva-subject-rights-requests-1--6895f3b3ef1ca6239ac8bb8a"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/governance-and-compliance--priva-privacy-risk-management--6895f3b3ef1ca6239ac8bb61"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/governance-and-compliance--priva-subject-rights-requests-10--6895f3b3ef1ca6239ac8bb38"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/governance-and-compliance--priva-subject-rights-requests-100--6895f3b3ef1ca6239ac8bb0f"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/cloud-services--power-pages-authenticated-users-t3-min-1000-units-100-usersper-sitemonth-capacity-pack--6895f3b3ef1ca6239ac8bae6"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/cloud-services--power-pages-authenticated-users-t2-min-100-units-100-usersper-sitemonth-capacity-pack--6895f3b2ef1ca6239ac8babd"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/cloud-services--power-pages-authenticated-users-t1-100-usersper-sitemonth-capacity-pack--6895f3b2ef1ca6239ac8ba94"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/cloud-services--power-pages-anonymous-users-t2-min-20-units-500-usersper-sitemonth-capacity-pack--6895f3b2ef1ca6239ac8ba6b"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/cloud-services--power-pages-anonymous-users-t1-500-usersper-sitemonth-capacity-pack--6895f3b2ef1ca6239ac8ba42"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/cloud-services--power-pages-anonymous-users-t3-min-200-units-500-usersper-sitemonth-capacity-pack--6895f3b2ef1ca6239ac8ba19"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/cloud-services--power-bi-pro--6895f3b2ef1ca6239ac8b9ef"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/cloud-services--power-bi-premium-per-user-add-on--6895f3b2ef1ca6239ac8b9c6"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/cloud-services--power-bi-premium-per-user--6895f3b2ef1ca6239ac8b99d"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/collaboration-tools--power-automate-unattended-rpa-add-on--6895f3b1ef1ca6239ac8b974"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/collaboration-tools--power-automate-process-mining-add-on--6895f3b1ef1ca6239ac8b94b"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/collaboration-tools--power-automate-process--6895f3b1ef1ca6239ac8b922"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/collaboration-tools--power-automate-premium--6895f3b1ef1ca6239ac8b8f9"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/collaboration-tools--power-automate-per-user-plan--6895f3b1ef1ca6239ac8b8d0"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/collaboration-tools--power-automate-per-flow-plan--6895f3b1ef1ca6239ac8b8a7"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/collaboration-tools--power-automate-hosted-process--6895f3b1ef1ca6239ac8b87e"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/collaboration-tools--power-apps-premium-2000-seat-min--6895f3b1ef1ca6239ac8b865"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/collaboration-tools--power-apps-premium--6895f3b1ef1ca6239ac8b83c"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/collaboration-tools--power-apps-per-app-plan-1-app-or-website--6895f3b1ef1ca6239ac8b813"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/cloud-services--power-platform-requests-add-on--6895f3b0ef1ca6239ac8b7ea"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/collaboration-tools--planner-plan-1--6895f3b0ef1ca6239ac8b7c1"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/collaboration-tools--planner-and-project-plan-5--6895f3b0ef1ca6239ac8b798"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/collaboration-tools--planner-and-project-plan-3--6895f3b0ef1ca6239ac8b76f"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/collaboration-tools--onedrive-for-business-plan-2--6895f3b0ef1ca6239ac8b746"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/collaboration-tools--onedrive-for-business-plan-1--6895f3b0ef1ca6239ac8b71d"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--office-365-f3--6895f3b0ef1ca6239ac8b6f4"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/collaboration-tools--office-365-f3-no-teams--6895f3b0ef1ca6239ac8b6cb"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/data-management--office-365-extra-file-storage--6895f3b0ef1ca6239ac8b6a2"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/communication--office-365-e5-no-teams-without-audio-conferencing--6895f3b0ef1ca6239ac8b679"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/collaboration-tools--office-365-e3-no-teams--6895f3afef1ca6239ac8b650"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--office-365-e1-plus--6895f3afef1ca6239ac8b627"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/collaboration-tools--office-365-e1-plus-no-teams--6895f3afef1ca6239ac8b5fe"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/collaboration-tools--office-365-e1-no-teams--6895f3afef1ca6239ac8b5d5"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/data-management--office-365-data-loss-prevention--6895f3afef1ca6239ac8b5ac"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--multi-geo-capabilities-in-office-365--6895f3afef1ca6239ac8b593"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--microsoft-viva-suite--6895f3afef1ca6239ac8b56a"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--microsoft-viva-insights-capacity--6895f3afef1ca6239ac8b541"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--microsoft-viva-insights--6895f3afef1ca6239ac8b518"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--microsoft-viva-glint--6895f3afef1ca6239ac8b4ff"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/communication--microsoft-viva-employee-communications-and-communities--6895f3aeef1ca6239ac8b4e6"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/collaboration-tools--microsoft-teams-shared-devices--6895f3aeef1ca6239ac8b4bd"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/communication--microsoft-teams-rooms-pro-without-audio-conferencing--6895f3aeef1ca6239ac8b484"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/communication--teams-phone-with-pay-as-you-go-calling-country-zone-2--6895f3aeef1ca6239ac8b46b"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/communication--microsoft-teams-phone-standard--6895f3aeef1ca6239ac8b442"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/communication--teams-phone-standard-flw--6895f3aeef1ca6239ac8b429"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/communication--microsoft-teams-essentials-with-phone--6895f3aeef1ca6239ac8b400"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/communication--teams-essentials-and-teams-phone-with-pay-as-you-go-calling-country-zone-2--6895f3aeef1ca6239ac8b3e7"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/communication--teams-essentials-and-teams-phone-with-domestic-calling--6895f3aeef1ca6239ac8b3be"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/collaboration-tools--microsoft-teams-essentials--6895f3adef1ca6239ac8b395"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--microsoft-teams-enterprise-unattended-license--6895f3adef1ca6239ac8b37c"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--microsoft-teams-enterprise--6895f3adef1ca6239ac8b353"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--microsoft-sustainability-manager-premium--6895f3adef1ca6239ac8b32a"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--microsoft-sustainability-manager-essentials--6895f3adef1ca6239ac8b301"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/data-management--microsoft-stream-storage-add-on-500-gb--6895f3adef1ca6239ac8b2d8"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--microsoft-stream-plan-2-for-office-365-add-on--6895f3adef1ca6239ac8b2af"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--microsoft-invoicing-test-23-year-seat-min-test--6895f3adef1ca6239ac8b296"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--microsoft-intune-suite-for-flw--6895f3adef1ca6239ac8b26d"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--microsoft-intune-suite--6895f3adef1ca6239ac8b244"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--microsoft-intune-remote-help-for-flw--6895f3acef1ca6239ac8b21b"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--microsoft-intune-plan-2-for-flw--6895f3acef1ca6239ac8b1f2"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--microsoft-intune-plan-2--6895f3acef1ca6239ac8b1c9"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/data-management--microsoft-intune-plan-1-storage-add-on--6895f3acef1ca6239ac8b1a0"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--microsoft-intune-plan-1--6895f3acef1ca6239ac8b177"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--microsoft-intune-plan-1-device--6895f3acef1ca6239ac8b14e"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--microsoft-intune-enterprise-application-management-flw--6895f3acef1ca6239ac8b125"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--microsoft-intune-enterprise-application-management--6895f3acef1ca6239ac8b0fc"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--microsoft-intune-endpoint-privilege-management-for-flw--6895f3acef1ca6239ac8b0d3"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--microsoft-intune-endpoint-privilege-management--6895f3abef1ca6239ac8b0aa"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/data-management--microsoft-intune-advanced-analytics--6895f3abef1ca6239ac8b081"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/data-management--microsoft-intune-advanced-analytics-for-flw--6895f3abef1ca6239ac8b058"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--microsoft-intune-remote-help--6895f3abef1ca6239ac8b02f"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/identity-and-access-management--microsoft-entra-workload-id--6895f3abef1ca6239ac8aff6"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/identity-and-access-management--microsoft-entra-suite--6895f3abef1ca6239ac8afcd"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/identity-and-access-management--microsoft-entra-suite-for-flw--6895f3abef1ca6239ac8afa4"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/identity-and-access-management--microsoft-entra-suite-add-on-for-microsoft-entra-id-f2-for-flw--6895f3abef1ca6239ac8af7b"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/identity-and-access-management--microsoft-entra-suite-add-on-for-microsoft-entra-id-p2--6895f3abef1ca6239ac8af52"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/identity-and-access-management--microsoft-entra-private-access--6895f3abef1ca6239ac8af29"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/identity-and-access-management--microsoft-entra-internet-access--6895f3aaef1ca6239ac8af00"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--remote-network-bandwidth--6895f3aaef1ca6239ac8aed7"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/identity-and-access-management--microsoft-entra-private-access-for-flw--6895f3aaef1ca6239ac8aeae"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/identity-and-access-management--microsoft-entra-internet-access-for-flw--6895f3aaef1ca6239ac8ae85"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/identity-and-access-management--microsoft-entra-id-p2--6895f3aaef1ca6239ac8ae5c"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/identity-and-access-management--microsoft-entra-id-f2--6895f3aaef1ca6239ac8ae33"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/identity-and-access-management--microsoft-entra-id-p1--6895f3aaef1ca6239ac8ae0a"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/identity-and-access-management--microsoft-entra-id-governance-add-on-for-microsoft-entra-id-p2--6895f3aaef1ca6239ac8ade1"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/identity-and-access-management--microsoft-entra-id-governance-add-on-for-microsoft-entra-id-f2-for-flw--6895f3aaef1ca6239ac8adb8"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/identity-and-access-management--microsoft-entra-id-governance-for-flw--6895f3a9ef1ca6239ac8ad8f"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/identity-and-access-management--microsoft-entra-id-governance--6895f3a9ef1ca6239ac8ad66"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--microsoft-defender-vulnerability-management-add-on-server--6895f3a9ef1ca6239ac8ad3d"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--microsoft-defender-vulnerability-management-for-flw--6895f3a9ef1ca6239ac8ad14"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--microsoft-defender-vulnerability-management-add-on--6895f3a9ef1ca6239ac8aceb"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--microsoft-defender-vulnerability-management--6895f3a9ef1ca6239ac8acc2"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--defender-threat-intelligence-api--6895f3a9ef1ca6239ac8ac99"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--defender-threat-intelligence--6895f3a9ef1ca6239ac8ac60"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--microsoft-defender-for-office-365-plan-2--6895f3a9ef1ca6239ac8ac37"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--microsoft-defender-for-office-365-f2--6895f3a8ef1ca6239ac8ac0e"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--microsoft-defender-for-office-365-plan-1--6895f3a8ef1ca6239ac8abe5"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--microsoft-defender-for-office-365-f1--6895f3a8ef1ca6239ac8abbc"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--microsoft-defender-for-iot-ot-site-license-l--6895f3a8ef1ca6239ac8aba3"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--microsoft-defender-for-iot-ot-site-license-xs--6895f3a8ef1ca6239ac8ab8a"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--microsoft-defender-for-iot-ot-site-license-s--6895f3a8ef1ca6239ac8ab71"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--microsoft-defender-for-iot-ot-site-license-m--6895f3a8ef1ca6239ac8ab58"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--microsoft-defender-for-iot-ot-site-license-xl--6895f3a8ef1ca6239ac8ab3f"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--microsoft-defender-for-iot-eiot-device-license-add-on--6895f3a8ef1ca6239ac8ab16"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/identity-and-access-management--microsoft-defender-for-identity--6895f3a8ef1ca6239ac8aaed"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/identity-and-access-management--microsoft-defender-for-identity-f1--6895f3a7ef1ca6239ac8aac4"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/governance-and-compliance--microsoft-defender-for-endpoint-p2--6895f3a7ef1ca6239ac8aa9b"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/governance-and-compliance--microsoft-defender-for-endpoint-server--6895f3a7ef1ca6239ac8aa72"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/governance-and-compliance--microsoft-defender-for-endpoint-f2--6895f3a7ef1ca6239ac8aa49"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/governance-and-compliance--microsoft-defender-for-endpoint-f1--6895f3a7ef1ca6239ac8aa20"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/governance-and-compliance--microsoft-defender-for-endpoint-p1--6895f3a7ef1ca6239ac8a9f7"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/cloud-services--microsoft-defender-for-cloud-apps--6895f3a7ef1ca6239ac8a9ce"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/cloud-services--microsoft-defender-for-cloud-apps-f1--6895f3a7ef1ca6239ac8a9a5"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--microsoft-defender-for-business-servers--6895f3a7ef1ca6239ac8a96c"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--microsoft-defender-for-business--6895f3a6ef1ca6239ac8a943"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--microsoft-copilot-studio--6895f3a6ef1ca6239ac8a91a"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/cloud-services--microsoft-cloud-pki--6895f3a6ef1ca6239ac8a8f1"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/cloud-services--microsoft-cloud-pki-for-flw--6895f3a6ef1ca6239ac8a8c8"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--clipchamp-standard--6895f3a6ef1ca6239ac8a89f"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--clipchamp-premium-add-on--6895f3a6ef1ca6239ac8a876"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--clipchamp-premium--6895f3a6ef1ca6239ac8a84d"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/collaboration-tools--microsoft-365-f3-no-teams--6895f3a6ef1ca6239ac8a824"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--microsoft-365-f3--6895f3a6ef1ca6239ac8a7fb"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/governance-and-compliance--microsoft-365-f5-compliance-add-on--6895f3a5ef1ca6239ac8a7d2"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--microsoft-365-f5-security-add-on--6895f3a5ef1ca6239ac8a7a9"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/governance-and-compliance--microsoft-365-f5-security-compliance-add-on--6895f3a5ef1ca6239ac8a780"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--microsoft-365-f1--6895f3a5ef1ca6239ac8a757"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/collaboration-tools--microsoft-365-f1-no-teams--6895f3a5ef1ca6239ac8a72e"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--microsoft-365-e5-security--6895f3a5ef1ca6239ac8a705"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/governance-and-compliance--microsoft-365-e5-insider-risk-management--6895f3a5ef1ca6239ac8a6dc"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/governance-and-compliance--microsoft-365-e5-information-protection-and-governance--6895f3a5ef1ca6239ac8a6b3"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/governance-and-compliance--microsoft-365-e5-ediscovery-and-audit--6895f3a5ef1ca6239ac8a68a"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/governance-and-compliance--microsoft-365-e5-compliance--6895f3a4ef1ca6239ac8a661"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/governance-and-compliance--compliance-manager-premium-assessment-add-on--6895f3a4ef1ca6239ac8a638"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/communication--microsoft-365-e5-security-3-year--6895f3a4ef1ca6239ac8a61f"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/communication--microsoft-365-e5-compliance-3-year--6895f3a4ef1ca6239ac8a606"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/communication--microsoft-365-e5-no-teams-without-audio-conferencing-3-year--6895f3a4ef1ca6239ac8a5ed"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/communication--microsoft-365-e3-no-teams-3-year--6895f3a4ef1ca6239ac8a5d4"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/communication--microsoft-365-e3-no-teams-unattended-license-3-year--6895f3a4ef1ca6239ac8a5bb"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/communication--microsoft-365-e5-no-teams-without-audio-conferencing--6895f3a4ef1ca6239ac8a592"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/collaboration-tools--microsoft-365-e3-no-teams--6895f3a4ef1ca6239ac8a569"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/collaboration-tools--microsoft-365-e3-no-teams-unattended-license--6895f3a4ef1ca6239ac8a540"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--microsoft-365-copilot-for-service--6895f3a3ef1ca6239ac8a527"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--microsoft-365-copilot-for-sales--6895f3a3ef1ca6239ac8a50e"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--microsoft-365-copilot--6895f3a3ef1ca6239ac8a4f5"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/collaboration-tools--microsoft-365-business-standard-no-teams--6895f3a3ef1ca6239ac8a4cc"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--microsoft-365-business-standard--6895f3a3ef1ca6239ac8a4a3"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/collaboration-tools--microsoft-365-business-premium-no-teams--6895f3a3ef1ca6239ac8a47a"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--microsoft-365-business-premium--6895f3a3ef1ca6239ac8a451"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/collaboration-tools--microsoft-365-business-basic-no-teams--6895f3a3ef1ca6239ac8a428"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--microsoft-365-business-basic--6895f3a3ef1ca6239ac8a3ff"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--microsoft-365-apps-for-enterprise--6895f3a2ef1ca6239ac8a3d6"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--microsoft-365-apps-for-business--6895f3a2ef1ca6239ac8a3ad"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/governance-and-compliance--m365-f5-insider-risk-management--6895f3a2ef1ca6239ac8a384"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/governance-and-compliance--m365-f5-information-protection-and-governance--6895f3a2ef1ca6239ac8a35b"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/governance-and-compliance--m365-f5-ediscovery-and-audit--6895f3a2ef1ca6239ac8a332"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--sensor-data-intelligence-additional-machines-add-in-for-dynamics-365-supply-chain-management--6895f3a2ef1ca6239ac8a2f9"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--sensor-data-intelligence-scenario-add-in-for-dynamics-365-supply-chain-management--6895f3a2ef1ca6239ac8a2c0"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/governance-and-compliance--insider-risk-management-forensic-evidence-100gb-add-on--6895f3a2ef1ca6239ac8a287"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--exchange-online-protection--6895f3a2ef1ca6239ac8a25e"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--exchange-online-kiosk--6895f3a1ef1ca6239ac8a235"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--exchange-online-archiving-for-exchange-server--6895f3a1ef1ca6239ac8a20c"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--exchange-online-archiving-for-exchange-online--6895f3a1ef1ca6239ac8a1e3"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--exchange-online-plan-2--6895f3a1ef1ca6239ac8a1ba"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--exchange-online-plan-1--6895f3a1ef1ca6239ac8a191"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--enterprise-mobility-security-e5--6895f3a1ef1ca6239ac8a168"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--enterprise-mobility-security-e3--6895f3a1ef1ca6239ac8a13f"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-commerce-scale-unit-standard-cloud--6895f3a1ef1ca6239ac8a106"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-commerce-scale-unit-premium-cloud--6895f3a1ef1ca6239ac8a0cd"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-commerce-scale-unit-basic-cloud--6895f3a0ef1ca6239ac8a094"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-commerce-recommendations--6895f3a0ef1ca6239ac8a05b"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-commerce-ratings-and-reviews--6895f3a0ef1ca6239ac8a022"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--ecdn--6895f3a0ef1ca6239ac89fe9"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-team-members--6895f3a0ef1ca6239ac89fb0"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-team-members-for-migration--6895f3a0ef1ca6239ac89f87"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-supply-chain-management-premium--6895f3a0ef1ca6239ac89f4e"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-supply-chain-management-attach-to-qualifying-dynamics-365-base-offer--6895f3a0ef1ca6239ac89f15"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-supply-chain-management--6895f3a0ef1ca6239ac89edc"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-sales-professional-attach-to-qualifying-dynamics-365-base-offer--6895f39fef1ca6239ac89ea3"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-sales-professional--6895f39fef1ca6239ac89e6a"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-sales-premium--6895f39fef1ca6239ac89e41"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-sales-insights--6895f39fef1ca6239ac89e08"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-sales-enterprise-edition-device--6895f39fef1ca6239ac89dcf"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-sales-enterprise-attach-to-qualifying-dynamics-365-base-offer--6895f39fef1ca6239ac89d96"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-sales-enterprise-edition--6895f39fef1ca6239ac89d5d"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-remote-assist-device--6895f39fef1ca6239ac89d24"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-remote-assist-attach--6895f39fef1ca6239ac89cfb"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-remote-assist--6895f39fef1ca6239ac89cc2"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-project-operations-attach--6895f39eef1ca6239ac89c89"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-project-operations--6895f39eef1ca6239ac89c50"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-operations-sandbox-tier-5premier-performance-testing--6895f39eef1ca6239ac89c17"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-operations-sandbox-tier-4standard-performance-testing--6895f39eef1ca6239ac89bde"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-operations-sandbox-tier-3premier-acceptance-testing--6895f39eef1ca6239ac89ba5"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-operations-sandbox-tier-2standard-acceptance-testing--6895f39eef1ca6239ac89b6c"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-operations-file-capacity--6895f39eef1ca6239ac89b43"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-operations-device--6895f39eef1ca6239ac89b0a"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-operations-database-capacity-tier-2-min-1000gb--6895f39eef1ca6239ac89ae1"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-operations-database-capacity--6895f39def1ca6239ac89ab8"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-operations-activity--6895f39def1ca6239ac89a7f"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-intelligent-voicebot-minutes-add-on--6895f39def1ca6239ac89a56"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-intelligent-order-management--6895f39def1ca6239ac89a2d"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-human-resources--6895f39def1ca6239ac899f4"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-human-resources-attach-to-qualifying-dynamics-365-base-offer--6895f39def1ca6239ac899bb"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-human-resources-sandbox--6895f39def1ca6239ac89982"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-human-resources-self-service--6895f39def1ca6239ac89949"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-guides-device--6895f39def1ca6239ac89910"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-guides--6895f39cef1ca6239ac898e7"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-finance-premium--6895f39cef1ca6239ac898ae"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-finance--6895f39cef1ca6239ac89875"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-finance-attach-to-qualifying-dynamics-365-base-offer--6895f39cef1ca6239ac8983c"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-field-service-resource-scheduling-optimization--6895f39cef1ca6239ac89813"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-field-service-attach-to-qualifying-dynamics-365-base-offer--6895f39cef1ca6239ac897da"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-field-service-device--6895f39cef1ca6239ac897b1"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-field-service--6895f39cef1ca6239ac89778"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--electronic-invoicing-add-on-for-dynamics-365--6895f39cef1ca6239ac8973f"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-customer-voice-additional-responses--6895f39cef1ca6239ac89716"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-customer-voice--6895f39bef1ca6239ac896ed"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-customer-service-voice-channel-add-in--6895f39bef1ca6239ac896b4"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-customer-service-professional-attach-to-qualifying-dynamics-365-base-offer--6895f39bef1ca6239ac8967b"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-customer-service-professional--6895f39bef1ca6239ac89642"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-customer-service-premium--6895f39bef1ca6239ac89619"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-customer-service-enterprise--6895f39bef1ca6239ac895e0"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-customer-service-enterprise-device--6895f39bef1ca6239ac895a7"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-customer-service-enterprise-attach-to-qualifying-dynamics-365-base-offer--6895f39bef1ca6239ac8956e"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-unified-routing-add-on--6895f39bef1ca6239ac89545"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-customer-service-digital-messaging-and-voice-add-in--6895f39aef1ca6239ac8950c"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-customer-service-digital-messaging-add-on--6895f39aef1ca6239ac894d3"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-customer-service-chat--6895f39aef1ca6239ac894aa"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-customer-insights-journeys-t2-interacted-people--6895f39aef1ca6239ac89471"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-customer-insights-journeys-t1-interacted-people--6895f39aef1ca6239ac89438"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-customer-insights-data-t1-unified-people--6895f39aef1ca6239ac893ff"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-customer-insights-journeys-t3-interacted-people--6895f39aef1ca6239ac893c6"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-customer-insights-data-t3-unified-people--6895f39aef1ca6239ac8938d"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-customer-insights--6895f39aef1ca6239ac89354"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-customer-insights-attach--6895f399ef1ca6239ac8931b"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-customer-insights-data-t2-unified-people--6895f399ef1ca6239ac892e2"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-contact-center-voice--6895f399ef1ca6239ac892b9"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-contact-center-voice-add-on-for-customer-service-enterprise--6895f399ef1ca6239ac89290"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-contact-center-digital-add-on-for-customer-service-enterprise--6895f399ef1ca6239ac89267"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-contact-center-digital--6895f399ef1ca6239ac8923e"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-contact-center--6895f399ef1ca6239ac89215"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-contact-center-add-on-for-customer-service-enterprise--6895f399ef1ca6239ac891ec"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-e-commerce-tier-1-band-5--6895f399ef1ca6239ac891c3"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-e-commerce-tier-3-band-6-overage--6895f399ef1ca6239ac8919a"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-e-commerce-tier-2-band-4--6895f398ef1ca6239ac89171"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-e-commerce-tier-2-band-2--6895f398ef1ca6239ac89148"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-e-commerce-tier-1-band-6-overage--6895f398ef1ca6239ac8911f"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-e-commerce-tier-1-band-3-overage--6895f398ef1ca6239ac890f6"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-e-commerce-tier-1-band-1--6895f398ef1ca6239ac890cd"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-e-commerce-tier-3-band-4--6895f398ef1ca6239ac890a4"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-e-commerce-tier-2-band-3--6895f398ef1ca6239ac8907b"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-e-commerce-tier-3-band-3--6895f398ef1ca6239ac89052"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-e-commerce-tier-1-band-1-overage--6895f398ef1ca6239ac89029"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-e-commerce-tier-1-band-4--6895f398ef1ca6239ac89000"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-commerce-attach-to-qualifying-dynamics-365-base-offer--6895f397ef1ca6239ac88fc7"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-e-commerce-tier-3-band-4-overage--6895f397ef1ca6239ac88f9e"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-e-commerce-tier-3-band-2--6895f397ef1ca6239ac88f75"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-e-commerce-tier-3-band-6--6895f397ef1ca6239ac88f4c"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-e-commerce-tier-2-band-6--6895f397ef1ca6239ac88f23"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-e-commerce-tier-2-band-3-overage--6895f397ef1ca6239ac88efa"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-e-commerce-tier-1-band-6--6895f397ef1ca6239ac88ed1"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-e-commerce-tier-2-band-6-overage--6895f397ef1ca6239ac88ea8"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-e-commerce-tier-2-band-2-overage--6895f397ef1ca6239ac88e7f"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-e-commerce-tier-1-band-4-overage--6895f397ef1ca6239ac88e56"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-e-commerce-tier-3-band-3-overage--6895f396ef1ca6239ac88e2d"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-commerce--6895f396ef1ca6239ac88df4"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-e-commerce-tier-3-band-5-overage--6895f396ef1ca6239ac88dcb"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-e-commerce-tier-2-band-5-overage--6895f396ef1ca6239ac88da2"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-e-commerce-tier-3-band-1--6895f396ef1ca6239ac88d79"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-e-commerce-tier-2-band-4-overage--6895f396ef1ca6239ac88d50"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-e-commerce-tier-2-band-1--6895f396ef1ca6239ac88d27"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-e-commerce-tier-3-band-5--6895f396ef1ca6239ac88cfe"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-e-commerce-tier-1-band-2-overage--6895f396ef1ca6239ac88cd5"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-e-commerce-tier-3-band-1-overage--6895f395ef1ca6239ac88cac"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-e-commerce-tier-2-band-1-overage--6895f395ef1ca6239ac88c83"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-e-commerce-tier-2-band-5--6895f395ef1ca6239ac88c5a"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-e-commerce-tier-1-band-2--6895f395ef1ca6239ac88c31"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-e-commerce-tier-1-band-5-overage--6895f395ef1ca6239ac88c08"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-e-commerce-tier-3-band-2-overage--6895f395ef1ca6239ac88bdf"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-e-commerce-tier-1-band-3--6895f395ef1ca6239ac88bb6"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-call-intelligence-minutes-add-on--6895f395ef1ca6239ac88b8d"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/identity-and-access-management--dynamics-365-business-central-team-members--6895f395ef1ca6239ac88b54"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/identity-and-access-management--dynamics-365-business-central-premium--6895f395ef1ca6239ac88b1b"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/identity-and-access-management--dynamics-365-business-central-essentials-attach--6895f394ef1ca6239ac88ae2"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/identity-and-access-management--dynamics-365-business-central-essentials--6895f394ef1ca6239ac88aa9"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/identity-and-access-management--dynamics-365-business-central-device--6895f394ef1ca6239ac88a70"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/identity-and-access-management--dynamics-365-business-central-device-100-seat-min--6895f394ef1ca6239ac88a37"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/identity-and-access-management--dynamics-365-business-central-database-capacity-overage--6895f394ef1ca6239ac88a0e"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/identity-and-access-management--dynamics-365-business-central-database-capacity--6895f394ef1ca6239ac889e5"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/identity-and-access-management--dynamics-365-business-central-database-capacity-100gb--6895f394ef1ca6239ac889bc"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/identity-and-access-management--dynamics-365-business-central-additional-environment-addon--6895f394ef1ca6239ac88993"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-asset-management-addl-assets--6895f394ef1ca6239ac8895a"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/enterprise-applications--dynamics-365-operations-order-lines--6895f393ef1ca6239ac88931"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/data-management--dataverse-log-capacity-add-on--6895f393ef1ca6239ac88908"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/data-management--dataverse-file-capacity-add-on--6895f393ef1ca6239ac888df"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/data-management--dataverse-database-capacity-add-on-tier-2-min-1000gb--6895f393ef1ca6239ac888b6"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/data-management--dataverse-database-capacity-add-on--6895f393ef1ca6239ac8888d"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/data-management--cross-tenant-user-data-migration--6895f393ef1ca6239ac88874"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/cloud-services--ai-builder-capacity-add-on-t2-min-10-packs--6895f393ef1ca6239ac8884b"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/cloud-services--ai-builder-capacity-add-on-t1--6895f393ef1ca6239ac88822"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/cloud-services--ai-builder-capacity-add-on-t3-min-50-packs--6895f393ef1ca6239ac887f9"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/governance-and-compliance--advanced-ediscovery-storage--6895f392ef1ca6239ac887d0"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/communication--advanced-communications--6895f392ef1ca6239ac887a7"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/data-management--advanced-data-residency--6895f392ef1ca6239ac8877e"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/governance-and-compliance--10-year-audit-log-retention-add-on--6895f392ef1ca6239ac88755"
+  },
+  {
+    "url": "https://shop.skysecure.ai/products/governance-and-compliance--10-year-audit-log-retention-add-on-for-flw--6895f392ef1ca6239ac8872c"
+  }
 ]
